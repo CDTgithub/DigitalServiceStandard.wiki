@@ -24,7 +24,7 @@ Each CWDS digital service will be assessed to make sure it passes the alpha Digi
 * The beta assessment happens before the beta version is made available to beta users
 * The live assessment happens before the product or services goes live
 
-// what criteria at which stage?
+> To be done: what criteria are relevant and assessed at what stage?
 
 ## Further reading
 
