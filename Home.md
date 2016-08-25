@@ -20,9 +20,9 @@ and has been changed where needed to meet the needs of the State of California.
 
 The Department of Technology's [IT Project Oversight Division](http://www.cio.ca.gov/ppmo/) will work with [California Child Welfare Digital Services](https://cwscms.osi.ca.gov/New-System) to assess and make sure each child welfare digital service passes the standard.
 
-* The alpha assessment happens after the alpha stage is reached
-* The beta assessment happens before the beta version is made available to beta users
-* The live assessment happens before the product or services goes live
+* The alpha assessment happens after a service reaches its alpha stage
+* The beta assessment must happen before a service beta is made available to beta users
+* The live assessment must happen before the product or services go live
 
 > To be done: what criteria are relevant and assessed at what stage?
 
