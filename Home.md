@@ -28,4 +28,4 @@ Each CWDS digital service will be assessed to make sure it passes the alpha Digi
 
 ## Further reading
 
-Child Welfare Digital Services team members with Sharepoint access can find more information in the [CWDS Playbook](https://osicagov.sharepoint.com/sites/projects/CWS-NS/Agile/_layouts/15/DocIdRedir.aspx?ID=PROJ-1858604116-65).
+[Child Welfare Digital Services](https://cwscms.osi.ca.gov/New-System) team members with Sharepoint access can find more information in the [CWDS Playbook](https://osicagov.sharepoint.com/sites/projects/CWS-NS/Agile/_layouts/15/DocIdRedir.aspx?ID=PROJ-1858604116-65).
