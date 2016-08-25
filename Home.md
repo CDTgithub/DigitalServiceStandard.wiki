@@ -18,7 +18,7 @@ and has been changed where needed to meet the needs of the State of California.
 
 This standard is being used by the Department of Technology's [IT Project Oversight Division](http://www.cio.ca.gov/ppmo/) to ensure the progress and success of the [California Child Welfare Digital Services](https://cwscms.osi.ca.gov/New-System) (CWDS) project. The standard has been designed to support user-centered, agile, iterative development techniques. 
 
-Each CWDS digital service will be assessed to make sure it passes the alpha Digital Service Standard. 
+Each CWDS digital service will be assessed to make sure it passes the standard. 
 
 * The alpha assessment happens after the alpha stage
 * The beta assessment happens before the beta version is made available to beta users
