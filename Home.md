@@ -1,12 +1,12 @@
 ## The California Alpha Digital Service Standard
 
-The California [alpha Digital Service Standard](https://github.com/CDTgithub/DigitalServiceStandard/wiki/Alpha-Digital-Service-Standard) is a set of criteria to help government create and run digital services that:
+The California alpha [Digital Service Standard](https://github.com/CDTgithub/DigitalServiceStandard/wiki/Alpha-Digital-Service-Standard) is a set of criteria to help government create and run digital services that:
 
 * meet users' needs
 * are simple, safe and secure
 * are easy to frequently and quickly improve
 
-The alpha Digital Service Standard builds on the work of:
+This standard builds on the work of:
 
 * the [U.S. Digital Service Playbook](https://playbook.cio.gov)
 * the [U.K. Government Digital Service Standard](https://www.gov.uk/service-manual/service-standard) and 
