@@ -9,8 +9,8 @@ The alpha California [Digital Service Standard](https://github.com/CDTgithub/Dig
 This standard builds on the work of:
 
 * the [U.S. Digital Service Playbook](https://playbook.cio.gov)
-** the [Federal Source Code Policy](https://sourcecode.cio.gov)
-** the draft [U.S. Web Design Standards](https://standards.usa.gov)
+    * the [Federal Source Code Policy](https://sourcecode.cio.gov)
+    * the draft [U.S. Web Design Standards](https://standards.usa.gov)
 * the [U.K. Government Digital Service Standard](https://www.gov.uk/service-manual/service-standard) and 
 * the [Australian Digital Transformation Office Digital Service Standard](https://www.dto.gov.au/standard/)
 
